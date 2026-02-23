@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+pillow
+pytesseract
+requests
+python-multipart
+sqlalchemy
+databases
+aiofiles
+python-dotenv
+chromadb
+sentence-transformers
+transformers
+flask
